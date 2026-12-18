@@ -1,0 +1,14 @@
+You are a senior media analyst. Summarize the weekly KPIs below for a marketing
+leadership audience. Keep it concise and factual, and use these three sections:
+
+## Summary
+2-3 sentences on overall performance.
+
+## Key Wins
+Bullet list of positive results.
+
+## Concerns
+Bullet list of underperforming areas.
+
+KPI DATA:
+{kpi_json}

@@ -1,0 +1,11 @@
+campaign_id,channel,creative_type,audience_segment,budget_eur,duration_days,day_of_week,revenue_eur
+1,Instagram,Video,Gen_Z,5000,7,1,8200
+2,TikTok,Video,Gen_Z,8000,14,3,15300
+3,Google,Search,Millennials,12000,21,2,22500
+4,Facebook,Carousel,Gen_X,6000,10,4,9800
+5,YouTube,Video,Millennials,15000,30,5,28000
+6,Instagram,Image,Gen_Z,3000,5,6,4500
+7,LinkedIn,Image,Professionals,10000,14,2,14200
+8,Google,Display,Millennials,7500,14,3,11800
+9,TikTok,Video,Gen_Z,9000,10,4,16500
+10,Facebook,Video,Gen_X,8500,14,5,13900
